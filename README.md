@@ -25,7 +25,10 @@ This project was created to explore AI based website development and to build a 
 - Understanding AI assisted web development  
 - Improving UI/UX design thinking  
 - Building structured eCommerce layout  
-- Working with modern website builders  
+- Working with modern website builders
+
+  ## Author
+Created by a student exploring AI, web development, and creative digital design.
 
 ## Live Link
 https://lovable.dev/projects/32c6ad1a-6520-4e8c-a57b-088eaf050f91
